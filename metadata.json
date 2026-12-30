@@ -1,0 +1,6 @@
+{
+  "name": "HindiSpeak — Hindi B1 AI Speaking Studio",
+  "description": "Langua-inspired Hindi B1 conversation, roleplay, teaching mode, spaced-repetition vocabulary, and immersion app connected to your Kaggle Gemma 2 9B (Ollama) model via an editable Cloudflare tunnel.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
